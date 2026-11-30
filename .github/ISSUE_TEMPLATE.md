@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - November 27, 2026
+title: Latest Papers - November 30, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,6 +7,8 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Codec training with implicit bandwidth extension for high fidelity speech synthesis](https://arxiv.org/abs/2611.36094v1)** |  | 2026-11-26 |  |
+| **[An Eight-Layer Framework for Synthetic ATC Speech Generation: Real-First ASR Adaptation and Operational Information Preservation at KDAB](https://arxiv.org/abs/2611.35366v1)** |  | 2026-11-26 | <details><summary>22 pa...</summary><p>22 pages, 3 figures, 10 tables. An earlier version was submitted to the Transportation Research Board (TRB) Annual Meeting for presentation in January 2027</p></details> |
 | **[Evaluating Cine and Tagged MRI-to-Speech Synthesis with Complementary Metrics and MRI-Free Controls](https://arxiv.org/abs/2611.33786v1)** |  | 2026-11-25 | <details><summary>Accep...</summary><p>Accepted for an invited oral presentation in the Deep Dive session of SPIE Medical Imaging 2027, Vancouver, February 2027. 10 pages, 4 figures, 1 table</p></details> |
 | **[Ultrasound Watermark: Real-time Acoustic Watermarking against Voice Scams on Smartphones](https://arxiv.org/abs/2611.30106v1)** |  | 2026-11-23 |  |
 | **[PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis](https://arxiv.org/abs/2611.29455v1)** |  | 2026-11-22 | <details><summary>7 pag...</summary><p>7 pages, 6 figures, 1 table. Code: https://github.com/Firojpaudel/PAWP_TTS | Audio Demo: https://huggingface.co/spaces/Firoj112/pawp-tts-demo | Models: https://huggingface.co/Firoj112/pawp-tts-1.5m and https://huggingface.co/Firoj112/pawp-tts-300k</p></details> |
@@ -20,12 +22,13 @@ labels: documentation
 | **[Detector-Guided Vocoder Training for Adversarial Text-to-Speech Synthesis](https://arxiv.org/abs/2611.04511v1)** |  | 2026-11-03 | <details><summary>Accep...</summary><p>Accepted at WIFS 2026</p></details> |
 | **[Task-Aware Joint Pruning and Distillation for Efficient Audio Deepfake Detection](https://arxiv.org/abs/2610.05264v2)** |  | 2026-11-02 | <details><summary>6 pag...</summary><p>6 pages, 4 figures, Proceedings of Interspeech 2026</p></details> |
 | **[Nedimo: An Evidence-Grounded Multilingual Pipeline for AI-Generated Sleep Stories](https://arxiv.org/abs/2610.40970v1)** |  | 2026-10-29 | <details><summary>7 pag...</summary><p>7 pages, 3 figures, 3 tables</p></details> |
-| **[Reading-Level Verification of Kanji Words in Japanese Financial Speech Synthesis](https://arxiv.org/abs/2610.39168v1)** |  | 2026-10-29 | <details><summary>6 pag...</summary><p>6 pages, 4 figures, 7 tables</p></details> |
-| **[Pronunciation-Supervised Text-to-Speech for Irish (Gaeilge)](https://arxiv.org/abs/2610.38384v1)** |  | 2026-10-28 |  |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091v1)** |  | 2026-11-26 |  |
+| **[A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential](https://arxiv.org/abs/2607.12235v3)** |  | 2026-11-25 |  |
+| **[Spectral Boundary Failures in Voiceless Obstruents Across Modern Neural TTS Architectures](https://arxiv.org/abs/2611.35127v1)** |  | 2026-11-25 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, 1 table. Submitted to Interspeech 2026</p></details> |
 | **[InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS](https://arxiv.org/abs/2611.33937v1)** |  | 2026-11-25 |  |
 | **[Rhythm-TTS: High-Fidelity Shortcut Latent Modeling and Probabilistic Rhythm Generation for Zero-Shot Text-to-Speech](https://arxiv.org/abs/2510.02848v4)** |  | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted at EACL (Findings) 2027</p></details> |
 | **[Scoring L2 Pronunciation Without Synthesis: Counterfactual Velocity Contrast in Frozen Flow-Matching TTS](https://arxiv.org/abs/2611.29985v1)** |  | 2026-11-23 |  |
@@ -38,9 +41,6 @@ labels: documentation
 | **[Guidance at Pure Noise Erodes Speaker Similarity in Few-Step Token-Conditioned Flow-Matching TTS](https://arxiv.org/abs/2611.11179v1)** |  | 2026-11-08 | <details><summary>13 pa...</summary><p>13 pages, 8 figures. Submitted to IEEE Transactions on Audio, Speech and Language Processing. Code: https://github.com/16jhlee/FSU</p></details> |
 | **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](https://arxiv.org/abs/2611.10162v1)** |  | 2026-11-06 | 16 pages,3 figures |
 | **[Discovering Interpretable Acoustic Features in Autoregressive Voice-Cloning TTS Models](https://arxiv.org/abs/2610.40505v1)** |  | 2026-10-29 | Under review |
-| **[What Makes a Good Audio Prompt for Zero-Shot TTS? Learning Prompt Selection from Synthesis Outcomes](https://arxiv.org/abs/2610.40372v1)** |  | 2026-10-29 |  |
-| **[EmpDPO: Enabling Emphasis Control in TTS via Direct Preference Optimization](https://arxiv.org/abs/2610.39427v1)** |  | 2026-10-29 | <details><summary>5 pag...</summary><p>5 pages, 3 figures. Submitted to ICASSP 2027. Audio samples: https://chaonan99.github.io/empdpo-demo/</p></details> |
-| **[Interaction Effects Between Learner Characteristics and Dialogue Format in LLM- and TTS-Generated Dialogue-Based Lessons](https://arxiv.org/abs/2608.20822v2)** |  | 2026-10-27 | <details><summary>Revis...</summary><p>Revised version of a manuscript submitted to Education Sciences (MDPI); not yet peer-reviewed. The title has been changed from v1. 23 pages, 1 figure</p></details> |
 
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
@@ -64,6 +64,8 @@ labels: documentation
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091v1)** |  | 2026-11-26 |  |
+| **[When Does Predictor-Based RL Align with Human Perception? A Study of Subjective Rewards in Codec-Based Speech Language Models](https://arxiv.org/abs/2608.31035v2)** |  | 2026-11-26 | EACL 2027 Main |
 | **[ClusterVAD: Threshold-Free Unsupervised Voice Activity Detection with Pre-Trained Neural Representations](https://arxiv.org/abs/2611.33059v1)** |  | 2026-11-24 |  |
 | **[Is Prosody Encoded in the Neural Audio Codec Mimi?](https://arxiv.org/abs/2611.32795v1)** |  | 2026-11-24 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, Published as a Speech Prosody 2026 conference paper, 569-573, doi: 10.21437/SpeechProsody.2026-115</p></details> |
 | **[VoxSafeBench: Not Just What Is Said, but Who, How, and Where](https://arxiv.org/abs/2604.14548v3)** |  | 2026-11-16 |  |
@@ -77,5 +79,3 @@ labels: documentation
 | **[SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models](https://arxiv.org/abs/2606.25990v2)** |  | 2026-11-02 |  |
 | **[VoxServe: Streaming-Centric Serving System for Speech Language Models](https://arxiv.org/abs/2602.00269v2)** |  | 2026-10-31 | <details><summary>The c...</summary><p>The code is available at https://github.com/vox-serve/vox-serve</p></details> |
 | **[C3: Speech-Guided KV Retrieval for Long-Context SpeechLLM Inference](https://arxiv.org/abs/2611.00333v1)** |  | 2026-10-30 | <details><summary>accep...</summary><p>accepted to NeurIPS 2026 AXIOM workshop</p></details> |
-| **[From Transcription to Reformulation: Defining and Benchmarking Grounded Generative Speech Recognition](https://arxiv.org/abs/2610.41292v1)** |  | 2026-10-30 |  |
-| **[Apriel Voice 27B Preview: An Open Model for Speech, Reasoning, and Tool Use](https://arxiv.org/abs/2610.40738v1)** |  | 2026-10-29 |  |
