@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 01, 2026
+title: Latest Papers - December 03, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,6 +7,8 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis](https://arxiv.org/abs/2612.00824v1)** |  | 2026-12-01 | <details><summary>Submi...</summary><p>Submitted to IEEE Open Journal of Signal Processing (OJSP)</p></details> |
+| **[LFM3 Technical Report](https://arxiv.org/abs/2612.00514v1)** |  | 2026-11-30 | <details><summary>Model...</summary><p>Models: https://huggingface.co/collections/LiquidAI/lfm3</p></details> |
 | **[Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input](https://arxiv.org/abs/2611.40840v1)** |  | 2026-11-30 |  |
 | **[PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis](https://arxiv.org/abs/2611.29455v2)** |  | 2026-11-28 | <details><summary>7 pag...</summary><p>7 pages, 6 figures, 1 table. Code: https://github.com/Firojpaudel/PAWP_TTS | Audio Demo: https://huggingface.co/spaces/Firoj112/pawp-tts-demo | Models: https://huggingface.co/Firoj112/pawp-tts-1.5m and https://huggingface.co/Firoj112/pawp-tts-300k</p></details> |
 | **[BFA: Multilingual Neural Forced Alignment with Boundary-Trained Phone Posteriors](https://arxiv.org/abs/2509.23147v3)** |  | 2026-11-27 | <details><summary>27 pa...</summary><p>27 pages, excluding supplementary document</p></details> |
@@ -19,9 +21,7 @@ labels: documentation
 | **[Ultrasound Watermark: Real-time Acoustic Watermarking against Voice Scams on Smartphones](https://arxiv.org/abs/2611.30106v1)** |  | 2026-11-23 |  |
 | **[Preserving Prosody in Speaker Anonymization](https://arxiv.org/abs/2611.28290v1)** |  | 2026-11-20 | <details><summary>Submi...</summary><p>Submitted to ICASSP 2027</p></details> |
 | **[DRVEXO-4B-Unified: Design and Evaluation of a Modular Speech-Vision System](https://arxiv.org/abs/2611.25521v1)** |  | 2026-11-19 | 23 pages, 5 figures |
-| **[A Speech-LLM Framework for Enrollment-Free Wake-Word-Guided Target-Speaker Recognition in Complex Noisy Scenarios for Seamless Human-Machine Interaction](https://arxiv.org/abs/2611.19844v1)** |  | 2026-11-15 |  |
 | **[Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live](https://arxiv.org/abs/2611.19118v1)** |  | 2026-11-14 | <details><summary>12 pa...</summary><p>12 pages, 6 figures, 11 tables. Code and data: https://github.com/AILabFr8tech/voice-negotiation-agents (archived at https://doi.org/10.5281/zenodo.24211550)</p></details> |
-| **[Ninada: Sub-Clause Split-Graph VITS Streaming and Capability-Routed 24 kHz Speech Synthesis Across Twelve Scripts](https://arxiv.org/abs/2611.10035v2)** |  | 2026-11-10 | <details><summary>6 pag...</summary><p>6 pages, 2 figures, 3 tables. Open-source browser, NodeJS, and Python implementation with interactive demo at https://hemanth.github.io/ninada/ and https://github.com/hemanth/ninada</p></details> |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
@@ -64,6 +64,8 @@ labels: documentation
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Depth-Wise Reasoning Trajectory Alignment for Extending Large Language Models to Speech](https://arxiv.org/abs/2612.01443v1)** |  | 2026-12-01 |  |
+| **[What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation](https://arxiv.org/abs/2612.01296v1)** |  | 2026-12-01 |  |
 | **[WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](https://arxiv.org/abs/2611.36921v1)** |  | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted at IEEE SLT 2026</p></details> |
 | **[TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091v1)** |  | 2026-11-26 |  |
 | **[When Does Predictor-Based RL Align with Human Perception? A Study of Subjective Rewards in Codec-Based Speech Language Models](https://arxiv.org/abs/2608.31035v2)** |  | 2026-11-26 | EACL 2027 Main |
@@ -77,5 +79,3 @@ labels: documentation
 | **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](https://arxiv.org/abs/2611.10162v1)** |  | 2026-11-06 | 16 pages,3 figures |
 | **[Decode Before You Hear: Speculative Listening for Chunk-Interleaved Full-Duplex Speech Language Models](https://arxiv.org/abs/2611.06982v1)** |  | 2026-11-04 | <details><summary>13 pa...</summary><p>13 pages, 6 figures, 8 tables</p></details> |
 | **[Do Multi-Turn Conversational Capabilities Carry Over from Text to Speech? A Parallel Multilingual Benchmark](https://arxiv.org/abs/2611.04390v1)** |  | 2026-11-03 |  |
-| **[SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models](https://arxiv.org/abs/2606.25990v2)** |  | 2026-11-02 |  |
-| **[VoxServe: Streaming-Centric Serving System for Speech Language Models](https://arxiv.org/abs/2602.00269v2)** |  | 2026-10-31 | <details><summary>The c...</summary><p>The code is available at https://github.com/vox-serve/vox-serve</p></details> |
