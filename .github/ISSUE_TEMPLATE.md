@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 03, 2026
+title: Latest Papers - December 04, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -45,6 +45,7 @@ labels: documentation
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[MixCards: Evaluating Structured Descriptions of Multi-Source Sound Scenes](https://arxiv.org/abs/2610.38276v2)** |  | 2026-12-02 | <details><summary>Bench...</summary><p>Benchmark dataset: https://doi.org/10.5281/zenodo.23702059 Code: https://github.com/Sound-Captioning-for-Accessibility/mixcardbench</p></details> |
 | **[Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation](https://arxiv.org/abs/2611.41822v1)** |  | 2026-11-30 |  |
 | **[NextMe-800: Anticipating Personal Behavior from Months of Egocentric Video](https://arxiv.org/abs/2610.01461v2)** |  | 2026-11-28 | <details><summary>29 pa...</summary><p>29 pages, 12 figures. Dataset and benchmark: https://huggingface.co/datasets/mmm8383/NextMe-800 ; project page: https://kkkkawayi.github.io/nextme-800/</p></details> |
 | **[LAION-BVD: A 13-Million-Hour Open Video Dataset for Multimodal Pre-training](https://arxiv.org/abs/2608.24845v3)** |  | 2026-11-25 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
@@ -52,7 +53,6 @@ labels: documentation
 | **[Walrus Technical Report](https://arxiv.org/abs/2611.13689v1)** |  | 2026-11-10 | <details><summary>30 pa...</summary><p>30 pages, 3 figures, technical report</p></details> |
 | **[LAION-Audio-XL: A Web-Scale Corpus and Scaling Studies for Contrastive Language-Audio Pretraining](https://arxiv.org/abs/2611.11592v1)** |  | 2026-11-08 | <details><summary>Proje...</summary><p>Project page: https://projects.laion.ai/clap2/</p></details> |
 | **[LongCap: Hour-Scale Timestamped Audio Captioning via Chunk-wise Processing](https://arxiv.org/abs/2611.11125v1)** |  | 2026-11-08 | <details><summary>26 pa...</summary><p>26 pages. Project page: https://jctian98.github.io/longcap/</p></details> |
-| **[MixCards: Evaluating Structured Descriptions of Multi-Source Sound Scenes](https://arxiv.org/abs/2610.38276v1)** |  | 2026-10-28 | <details><summary>Bench...</summary><p>Benchmark dataset: https://doi.org/10.5281/zenodo.23702059 Code: https://github.com/Sound-Captioning-for-Accessibility/mixcardbench</p></details> |
 | **[TAC2: Timestamped Audio Captioning as composable functions](https://arxiv.org/abs/2610.36568v1)** |  | 2026-10-27 | 22 pages |
 | **[Predicting Music Valence and Arousal via Textual and Multimodal In-Context Learning in Large Language Models](https://arxiv.org/abs/2610.31202v1)** |  | 2026-10-22 | <details><summary>Submi...</summary><p>Submitted to ICASSP 2027</p></details> |
 | **[TAC: Timestamped Audio Captioning](https://arxiv.org/abs/2602.15766v2)** |  | 2026-10-06 |  |
