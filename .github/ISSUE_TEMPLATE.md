@@ -64,6 +64,8 @@ labels: documentation
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs](https://arxiv.org/abs/2612.06192v1)** |  | 2026-12-03 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027. Extended version including the technical appendix. 16 pages, 6 figures</p></details> |
+| **[Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://arxiv.org/abs/2612.05410v1)** |  | 2026-12-03 | <details><summary>18 pa...</summary><p>18 pages, 6 figures, 11 tables. Code: https://github.com/Manifestro/caesura ; model: https://huggingface.co/manifestro/caesura-0.6B</p></details> |
 | **[Depth-Wise Reasoning Trajectory Alignment for Extending Large Language Models to Speech](https://arxiv.org/abs/2612.01443v1)** |  | 2026-12-01 |  |
 | **[What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation](https://arxiv.org/abs/2612.01296v1)** |  | 2026-12-01 |  |
 | **[WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](https://arxiv.org/abs/2611.36921v1)** |  | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted at IEEE SLT 2026</p></details> |
@@ -77,5 +79,3 @@ labels: documentation
 | **[Quantifying the Generation Modality Gap in Speech-Text Language Models](https://arxiv.org/abs/2609.14743v3)** |  | 2026-11-10 | <details><summary>Accep...</summary><p>Accepted to SLT 2026, extended version with appendix</p></details> |
 | **[Walrus Technical Report](https://arxiv.org/abs/2611.13689v1)** |  | 2026-11-10 | <details><summary>30 pa...</summary><p>30 pages, 3 figures, technical report</p></details> |
 | **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](https://arxiv.org/abs/2611.10162v1)** |  | 2026-11-06 | 16 pages,3 figures |
-| **[Decode Before You Hear: Speculative Listening for Chunk-Interleaved Full-Duplex Speech Language Models](https://arxiv.org/abs/2611.06982v1)** |  | 2026-11-04 | <details><summary>13 pa...</summary><p>13 pages, 6 figures, 8 tables</p></details> |
-| **[Do Multi-Turn Conversational Capabilities Carry Over from Text to Speech? A Parallel Multilingual Benchmark](https://arxiv.org/abs/2611.04390v1)** |  | 2026-11-03 |  |
