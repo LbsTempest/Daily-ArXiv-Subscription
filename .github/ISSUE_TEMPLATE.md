@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 04, 2026
+title: Latest Papers - December 07, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,6 +7,7 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089v1)** |  | 2026-12-04 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
 | **[UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis](https://arxiv.org/abs/2612.00824v1)** |  | 2026-12-01 | <details><summary>Submi...</summary><p>Submitted to IEEE Open Journal of Signal Processing (OJSP)</p></details> |
 | **[LFM3 Technical Report](https://arxiv.org/abs/2612.00514v1)** |  | 2026-11-30 | <details><summary>Model...</summary><p>Models: https://huggingface.co/collections/LiquidAI/lfm3</p></details> |
 | **[Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input](https://arxiv.org/abs/2611.40840v1)** |  | 2026-11-30 |  |
@@ -21,7 +22,6 @@ labels: documentation
 | **[Ultrasound Watermark: Real-time Acoustic Watermarking against Voice Scams on Smartphones](https://arxiv.org/abs/2611.30106v1)** |  | 2026-11-23 |  |
 | **[Preserving Prosody in Speaker Anonymization](https://arxiv.org/abs/2611.28290v1)** |  | 2026-11-20 | <details><summary>Submi...</summary><p>Submitted to ICASSP 2027</p></details> |
 | **[DRVEXO-4B-Unified: Design and Evaluation of a Modular Speech-Vision System](https://arxiv.org/abs/2611.25521v1)** |  | 2026-11-19 | 23 pages, 5 figures |
-| **[Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live](https://arxiv.org/abs/2611.19118v1)** |  | 2026-11-14 | <details><summary>12 pa...</summary><p>12 pages, 6 figures, 11 tables. Code and data: https://github.com/AILabFr8tech/voice-negotiation-agents (archived at https://doi.org/10.5281/zenodo.24211550)</p></details> |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
@@ -64,6 +64,7 @@ labels: documentation
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[In-Context Learning in Speech Language Models: Analyzing the Role of Acoustic Features, Linguistic Structure, and Induction Heads](https://arxiv.org/abs/2604.06356v2)** |  | 2026-12-04 | <details><summary>Camer...</summary><p>Camera-ready for EACL 2027</p></details> |
 | **[Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs](https://arxiv.org/abs/2612.06192v1)** |  | 2026-12-03 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027. Extended version including the technical appendix. 16 pages, 6 figures</p></details> |
 | **[Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://arxiv.org/abs/2612.05410v1)** |  | 2026-12-03 | <details><summary>18 pa...</summary><p>18 pages, 6 figures, 11 tables. Code: https://github.com/Manifestro/caesura ; model: https://huggingface.co/manifestro/caesura-0.6B</p></details> |
 | **[Depth-Wise Reasoning Trajectory Alignment for Extending Large Language Models to Speech](https://arxiv.org/abs/2612.01443v1)** |  | 2026-12-01 |  |
@@ -78,4 +79,3 @@ labels: documentation
 | **[Toward Fair Speech Technologies: A Comprehensive Survey of Bias and Fairness in Speech AI](https://arxiv.org/abs/2605.01597v3)** |  | 2026-11-14 | <details><summary>Accep...</summary><p>Accepted at TMLR, Survey Certificate</p></details> |
 | **[Quantifying the Generation Modality Gap in Speech-Text Language Models](https://arxiv.org/abs/2609.14743v3)** |  | 2026-11-10 | <details><summary>Accep...</summary><p>Accepted to SLT 2026, extended version with appendix</p></details> |
 | **[Walrus Technical Report](https://arxiv.org/abs/2611.13689v1)** |  | 2026-11-10 | <details><summary>30 pa...</summary><p>30 pages, 3 figures, technical report</p></details> |
-| **[M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](https://arxiv.org/abs/2611.10162v1)** |  | 2026-11-06 | 16 pages,3 figures |
