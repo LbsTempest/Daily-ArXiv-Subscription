@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 08, 2026
+title: Latest Papers - December 09, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,12 +7,13 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089v2)** |  | 2026-12-07 | <details><summary>Exten...</summary><p>Extended Version with Appendix, 18 pages</p></details> |
 | **[AI-Driven Modular Services for Accessible Multilingual Education in Immersive Extended Reality Settings: Integrating Speech Processing, Translation, and Sign Language Rendering](https://arxiv.org/abs/2604.05591v2)** |  | 2026-12-07 | <details><summary>21 pa...</summary><p>21 pages. Author affiliation updated; no changes to the content</p></details> |
 | **[Multimodal Co-Generation With Continuous Bitstream Diffusion](https://arxiv.org/abs/2610.14349v2)** |  | 2026-12-06 |  |
 | **[Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697v1)** |  | 2026-12-06 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
+| **[SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing](https://arxiv.org/abs/2612.11830v1)** |  | 2026-12-05 |  |
 | **[Morpho-VITS: Variational Inference with Morphological Modeling for End-to-End Speech Synthesis of a Tonal Bantu Language](https://arxiv.org/abs/2609.24310v2)** |  | 2026-12-04 | <details><summary>6 pag...</summary><p>6 pages, 2 figures, 2 tables</p></details> |
 | **[How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](https://arxiv.org/abs/2612.07608v1)** |  | 2026-12-04 | <details><summary>20 pa...</summary><p>20 pages, 3 figures, 11 tables. Code: https://github.com/ilyoskaist/uzbek-tts-data-requirements</p></details> |
-| **[Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089v1)** |  | 2026-12-04 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
 | **[UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis](https://arxiv.org/abs/2612.00824v1)** |  | 2026-12-01 | <details><summary>Submi...</summary><p>Submitted to IEEE Open Journal of Signal Processing (OJSP)</p></details> |
 | **[LFM3 Technical Report](https://arxiv.org/abs/2612.00514v1)** |  | 2026-11-30 | <details><summary>Model...</summary><p>Models: https://huggingface.co/collections/LiquidAI/lfm3</p></details> |
 | **[Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input](https://arxiv.org/abs/2611.40840v1)** |  | 2026-11-30 |  |
@@ -21,11 +22,13 @@ labels: documentation
 | **[Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197v1)** |  | 2026-11-27 | 16 pages, 7 figures |
 | **[WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](https://arxiv.org/abs/2611.36921v1)** |  | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted at IEEE SLT 2026</p></details> |
 | **[Prominence and Boundary Strength Modulation in Speech Synthesis](https://arxiv.org/abs/2611.36104v1)** |  | 2026-11-26 | <details><summary>Accep...</summary><p>Accepted version (post-print). © 2026 IEEE</p></details> |
-| **[Codec training with implicit bandwidth extension for high fidelity speech synthesis](https://arxiv.org/abs/2611.36094v1)** |  | 2026-11-26 |  |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single resource](https://arxiv.org/abs/2612.12795v1)** |  | 2026-12-08 |  |
+| **[Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](https://arxiv.org/abs/2612.12745v1)** |  | 2026-12-08 |  |
+| **[Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](https://arxiv.org/abs/2612.12071v1)** |  | 2026-12-07 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 8 tables</p></details> |
 | **[TTS-PRISM: A Perceptual Reasoning and Interpretable Speech Model for Fine-Grained Diagnosis](https://arxiv.org/abs/2604.22225v2)** |  | 2026-12-06 | <details><summary>Accep...</summary><p>Accepted at NCMMSC 2026. Revised version</p></details> |
 | **[VoXtream3: Efficient Streaming Multilingual TTS](https://arxiv.org/abs/2612.07804v1)** |  | 2026-12-04 | <details><summary>Techn...</summary><p>Technical report. 23 pages, 1 figure, 16 tables</p></details> |
 | **[How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](https://arxiv.org/abs/2612.07608v1)** |  | 2026-12-04 | <details><summary>20 pa...</summary><p>20 pages, 3 figures, 11 tables. Code: https://github.com/ilyoskaist/uzbek-tts-data-requirements</p></details> |
@@ -38,9 +41,6 @@ labels: documentation
 | **[Rhythm-TTS: High-Fidelity Shortcut Latent Modeling and Probabilistic Rhythm Generation for Zero-Shot Text-to-Speech](https://arxiv.org/abs/2510.02848v4)** |  | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted at EACL (Findings) 2027</p></details> |
 | **[Scoring L2 Pronunciation Without Synthesis: Counterfactual Velocity Contrast in Frozen Flow-Matching TTS](https://arxiv.org/abs/2611.29985v1)** |  | 2026-11-23 |  |
 | **[Tenlai-TTS 2.0: Continuous-Representation LLM-Based TTS System with End-to-End Training](https://arxiv.org/abs/2611.29226v1)** |  | 2026-11-22 |  |
-| **[EAF-TTS: Rethinking Codec-Latent Coordinates for Flow TTS](https://arxiv.org/abs/2611.27214v1)** |  | 2026-11-20 |  |
-| **[No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices](https://arxiv.org/abs/2611.20822v1)** |  | 2026-11-16 | <details><summary>Proce...</summary><p>Proceedings of Interspeech 2026</p></details> |
-| **[Auditory-Feedback-Conditioned Flow TTS for Implicit Lombard Adaptation](https://arxiv.org/abs/2611.19260v1)** |  | 2026-11-14 |  |
 
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
@@ -64,6 +64,8 @@ labels: documentation
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids](https://arxiv.org/abs/2612.12202v1)** |  | 2026-12-07 | <details><summary>16 pa...</summary><p>16 pages, 7 figures, 11 tables. Project page: https://listen-speak-move.github.io</p></details> |
+| **[ParaGeo: Decomposing Paralinguistic Variation into a Shared Latent Geometry](https://arxiv.org/abs/2610.03125v2)** |  | 2026-12-07 |  |
 | **[Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR](https://arxiv.org/abs/2612.10578v1)** |  | 2026-12-07 | <details><summary>Accep...</summary><p>Accepted to ISCSLP 2026</p></details> |
 | **[In-Context Learning in Speech Language Models: Analyzing the Role of Acoustic Features, Linguistic Structure, and Induction Heads](https://arxiv.org/abs/2604.06356v2)** |  | 2026-12-04 | <details><summary>Camer...</summary><p>Camera-ready for EACL 2027</p></details> |
 | **[Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs](https://arxiv.org/abs/2612.06192v1)** |  | 2026-12-03 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027. Extended version including the technical appendix. 16 pages, 6 figures</p></details> |
@@ -75,7 +77,5 @@ labels: documentation
 | **[When Does Predictor-Based RL Align with Human Perception? A Study of Subjective Rewards in Codec-Based Speech Language Models](https://arxiv.org/abs/2608.31035v2)** |  | 2026-11-26 | EACL 2027 Main |
 | **[ClusterVAD: Threshold-Free Unsupervised Voice Activity Detection with Pre-Trained Neural Representations](https://arxiv.org/abs/2611.33059v1)** |  | 2026-11-24 |  |
 | **[Is Prosody Encoded in the Neural Audio Codec Mimi?](https://arxiv.org/abs/2611.32795v1)** |  | 2026-11-24 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, Published as a Speech Prosody 2026 conference paper, 569-573, doi: 10.21437/SpeechProsody.2026-115</p></details> |
+| **[fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija](https://arxiv.org/abs/2612.11785v1)** |  | 2026-11-21 |  |
 | **[VoxSafeBench: Not Just What Is Said, but Who, How, and Where](https://arxiv.org/abs/2604.14548v3)** |  | 2026-11-16 |  |
-| **[Learning from Distribution: Rethinking One-Hot Supervision for ASR and QA in Speech Language Models](https://arxiv.org/abs/2611.20436v1)** |  | 2026-11-16 |  |
-| **[Toward Fair Speech Technologies: A Comprehensive Survey of Bias and Fairness in Speech AI](https://arxiv.org/abs/2605.01597v3)** |  | 2026-11-14 | <details><summary>Accep...</summary><p>Accepted at TMLR, Survey Certificate</p></details> |
-| **[Quantifying the Generation Modality Gap in Speech-Text Language Models](https://arxiv.org/abs/2609.14743v3)** |  | 2026-11-10 | <details><summary>Accep...</summary><p>Accepted to SLT 2026, extended version with appendix</p></details> |
