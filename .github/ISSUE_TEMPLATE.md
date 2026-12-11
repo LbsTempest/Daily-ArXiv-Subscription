@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 10, 2026
+title: Latest Papers - December 11, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,7 +7,8 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
-| **[Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697v2)** |  | 2026-12-09 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
+| **[Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697v3)** |  | 2026-12-10 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
+| **[Heard Enough to Act: Early Tool Calling in Spoken Dialogue Systems](https://arxiv.org/abs/2610.34653v2)** |  | 2026-12-10 | <details><summary>Submi...</summary><p>Submitted to ICASSP 2027</p></details> |
 | **[Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089v2)** |  | 2026-12-07 | <details><summary>Exten...</summary><p>Extended Version with Appendix, 18 pages</p></details> |
 | **[AI-Driven Modular Services for Accessible Multilingual Education in Immersive Extended Reality Settings: Integrating Speech Processing, Translation, and Sign Language Rendering](https://arxiv.org/abs/2604.05591v2)** |  | 2026-12-07 | <details><summary>21 pa...</summary><p>21 pages. Author affiliation updated; no changes to the content</p></details> |
 | **[Multimodal Co-Generation With Continuous Bitstream Diffusion](https://arxiv.org/abs/2610.14349v2)** |  | 2026-12-06 |  |
@@ -21,11 +22,12 @@ labels: documentation
 | **[BFA: Multilingual Neural Forced Alignment with Boundary-Trained Phone Posteriors](https://arxiv.org/abs/2509.23147v3)** |  | 2026-11-27 | <details><summary>27 pa...</summary><p>27 pages, excluding supplementary document</p></details> |
 | **[Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197v1)** |  | 2026-11-27 | 16 pages, 7 figures |
 | **[WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](https://arxiv.org/abs/2611.36921v1)** |  | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted at IEEE SLT 2026</p></details> |
-| **[Prominence and Boundary Strength Modulation in Speech Synthesis](https://arxiv.org/abs/2611.36104v1)** |  | 2026-11-26 | <details><summary>Accep...</summary><p>Accepted version (post-print). © 2026 IEEE</p></details> |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[TT-FSI: Scalable Faithful Shapley Interactions via Tensor-Train](https://arxiv.org/abs/2601.01903v2)** |  | 2026-12-10 | <details><summary>Publi...</summary><p>Published version in IEEE Access; 3 authors; v2 replaces v1 with the published manuscript</p></details> |
+| **[LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](https://arxiv.org/abs/2612.16022v1)** |  | 2026-12-10 | <details><summary>Code ...</summary><p>Code and model weights are available at https://github.com/meituan-longcat/LongCat-AudioDiT2</p></details> |
 | **[Content-Stratified Evaluation of Adapted Neural-Codec TTS for Health Communication in Low Resource Languages](https://arxiv.org/abs/2612.14602v1)** |  | 2026-12-09 | <details><summary>18 pa...</summary><p>18 pages, 5 figures, 19 tables</p></details> |
 | **[TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single resource](https://arxiv.org/abs/2612.12795v1)** |  | 2026-12-08 |  |
 | **[Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](https://arxiv.org/abs/2612.12745v1)** |  | 2026-12-08 |  |
@@ -39,12 +41,11 @@ labels: documentation
 | **[A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential](https://arxiv.org/abs/2607.12235v3)** |  | 2026-11-25 |  |
 | **[Spectral Boundary Failures in Voiceless Obstruents Across Modern Neural TTS Architectures](https://arxiv.org/abs/2611.35127v1)** |  | 2026-11-25 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, 1 table. Submitted to Interspeech 2026</p></details> |
 | **[InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS](https://arxiv.org/abs/2611.33937v1)** |  | 2026-11-25 |  |
-| **[Rhythm-TTS: High-Fidelity Shortcut Latent Modeling and Probabilistic Rhythm Generation for Zero-Shot Text-to-Speech](https://arxiv.org/abs/2510.02848v4)** |  | 2026-11-23 | <details><summary>Accep...</summary><p>Accepted at EACL (Findings) 2027</p></details> |
-| **[Scoring L2 Pronunciation Without Synthesis: Counterfactual Velocity Contrast in Frozen Flow-Matching TTS](https://arxiv.org/abs/2611.29985v1)** |  | 2026-11-23 |  |
 
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[AudioMap: Cloze-and-Choice Reinforcement Learning for Time-Aware Dense Audio Captioning](https://arxiv.org/abs/2608.09559v2)** |  | 2026-12-10 |  |
 | **[MixCards: Evaluating Structured Descriptions of Multi-Source Sound Scenes](https://arxiv.org/abs/2610.38276v2)** |  | 2026-12-02 | <details><summary>Bench...</summary><p>Benchmark dataset: https://doi.org/10.5281/zenodo.23702059 Code: https://github.com/Sound-Captioning-for-Accessibility/mixcardbench</p></details> |
 | **[Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation](https://arxiv.org/abs/2611.41822v1)** |  | 2026-11-30 |  |
 | **[NextMe-800: Anticipating Personal Behavior from Months of Egocentric Video](https://arxiv.org/abs/2610.01461v2)** |  | 2026-11-28 | <details><summary>29 pa...</summary><p>29 pages, 12 figures. Dataset and benchmark: https://huggingface.co/datasets/mmm8383/NextMe-800 ; project page: https://kkkkawayi.github.io/nextme-800/</p></details> |
@@ -59,7 +60,6 @@ labels: documentation
 | **[CARD: Cross-component Audio Representation Distillation for Encoder-Free Audio Captioning](https://arxiv.org/abs/2607.04619v2)** |  | 2026-09-30 | <details><summary>Accep...</summary><p>Accepted to IEEE Spoken Language Technology (SLT) 2026</p></details> |
 | **[TEMA: Evidence-Grounded Temporal Question Answering in Multi-Turn Multi-Audio Dialogs](https://arxiv.org/abs/2609.30029v1)** |  | 2026-09-24 | 5 pages, 2 figures |
 | **[An Evaluation Framework for Structured Audio Captions Validated by Controlled Perturbations](https://arxiv.org/abs/2607.21424v2)** |  | 2026-09-24 |  |
-| **[AnyAudio-Judge: A Dynamic Rubric-Based Benchmark and Evaluator for Audio Instruction Following](https://arxiv.org/abs/2606.03116v2)** |  | 2026-09-17 | EMNLP 2026 |
 
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
