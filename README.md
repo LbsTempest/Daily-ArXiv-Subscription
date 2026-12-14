@@ -1,7 +1,7 @@
 # Daily Papers
 The project automatically fetches the latest papers from arXiv based on keywords.
 The subheadings in the README file represent the search keywords.
-Last update: 2026-12-11
+Last update: 2026-12-14
 
 ## Speech Synthesis
 | **Title** | **Link** | **Abstract** | **Date** | **Comment** |
