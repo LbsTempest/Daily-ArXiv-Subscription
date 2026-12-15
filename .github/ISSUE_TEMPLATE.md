@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 14, 2026
+title: Latest Papers - December 16, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,6 +7,9 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders](https://arxiv.org/abs/2612.21367v1)** |  | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027 (Main Track). 9 pages, 2 figures</p></details> |
+| **[Latent Bridge Purification for Breaking Perturbation-Based Voice Defenses](https://arxiv.org/abs/2601.02444v2)** |  | 2026-12-13 | <details><summary>Exten...</summary><p>Extended version of the accepted conference paper, including supplementary material, ablation studies, and computational overhead analysis</p></details> |
+| **[Fine-Tuning Orpheus-3B for Tajik Speech Synthesis](https://arxiv.org/abs/2612.20173v1)** |  | 2026-12-12 | <details><summary>4 pag...</summary><p>4 pages, 2 tables. Model: https://huggingface.co/SaidzodaEng/orpheus-tajik-tts</p></details> |
 | **[Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697v3)** |  | 2026-12-10 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
 | **[Heard Enough to Act: Early Tool Calling in Spoken Dialogue Systems](https://arxiv.org/abs/2610.34653v2)** |  | 2026-12-10 | <details><summary>Submi...</summary><p>Submitted to ICASSP 2027</p></details> |
 | **[Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089v2)** |  | 2026-12-07 | <details><summary>Exten...</summary><p>Extended Version with Appendix, 18 pages</p></details> |
@@ -19,28 +22,25 @@ labels: documentation
 | **[LFM3 Technical Report](https://arxiv.org/abs/2612.00514v1)** |  | 2026-11-30 | <details><summary>Model...</summary><p>Models: https://huggingface.co/collections/LiquidAI/lfm3</p></details> |
 | **[Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input](https://arxiv.org/abs/2611.40840v1)** |  | 2026-11-30 |  |
 | **[PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis](https://arxiv.org/abs/2611.29455v2)** |  | 2026-11-28 | <details><summary>7 pag...</summary><p>7 pages, 6 figures, 1 table. Code: https://github.com/Firojpaudel/PAWP_TTS | Audio Demo: https://huggingface.co/spaces/Firoj112/pawp-tts-demo | Models: https://huggingface.co/Firoj112/pawp-tts-1.5m and https://huggingface.co/Firoj112/pawp-tts-300k</p></details> |
-| **[BFA: Multilingual Neural Forced Alignment with Boundary-Trained Phone Posteriors](https://arxiv.org/abs/2509.23147v3)** |  | 2026-11-27 | <details><summary>27 pa...</summary><p>27 pages, excluding supplementary document</p></details> |
-| **[Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197v1)** |  | 2026-11-27 | 16 pages, 7 figures |
-| **[WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](https://arxiv.org/abs/2611.36921v1)** |  | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted at IEEE SLT 2026</p></details> |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[HybridEmo: Multi-Emotion Modeling for Instruction-Following TTS](https://arxiv.org/abs/2608.30325v2)** |  | 2026-12-14 | <details><summary>AAAI ...</summary><p>AAAI 2027. Code is available at https://github.com/ictnlp/HybridEmo. Demo page: https://zhouyan19.github.io/HybridEmo-demo/</p></details> |
+| **[Irodori-TTS v5 Technical Report](https://arxiv.org/abs/2612.20156v1)** |  | 2026-12-12 | <details><summary>16 pa...</summary><p>16 pages, 1 figure. Code: https://github.com/Aratako/Irodori-TTS</p></details> |
+| **[TTS-PRISM: A Perceptual Reasoning and Interpretable Speech Model for Fine-Grained Diagnosis](https://arxiv.org/abs/2604.22225v3)** |  | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted at NCMMSC 2026. Revised version</p></details> |
 | **[TT-FSI: Scalable Faithful Shapley Interactions via Tensor-Train](https://arxiv.org/abs/2601.01903v2)** |  | 2026-12-10 | <details><summary>Publi...</summary><p>Published version in IEEE Access; 3 authors; v2 replaces v1 with the published manuscript</p></details> |
 | **[LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](https://arxiv.org/abs/2612.16022v1)** |  | 2026-12-10 | <details><summary>Code ...</summary><p>Code and model weights are available at https://github.com/meituan-longcat/LongCat-AudioDiT2</p></details> |
 | **[Content-Stratified Evaluation of Adapted Neural-Codec TTS for Health Communication in Low Resource Languages](https://arxiv.org/abs/2612.14602v1)** |  | 2026-12-09 | <details><summary>18 pa...</summary><p>18 pages, 5 figures, 19 tables</p></details> |
 | **[TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single resource](https://arxiv.org/abs/2612.12795v1)** |  | 2026-12-08 |  |
 | **[Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](https://arxiv.org/abs/2612.12745v1)** |  | 2026-12-08 |  |
 | **[Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](https://arxiv.org/abs/2612.12071v1)** |  | 2026-12-07 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 8 tables</p></details> |
-| **[TTS-PRISM: A Perceptual Reasoning and Interpretable Speech Model for Fine-Grained Diagnosis](https://arxiv.org/abs/2604.22225v2)** |  | 2026-12-06 | <details><summary>Accep...</summary><p>Accepted at NCMMSC 2026. Revised version</p></details> |
 | **[VoXtream3: Efficient Streaming Multilingual TTS](https://arxiv.org/abs/2612.07804v1)** |  | 2026-12-04 | <details><summary>Techn...</summary><p>Technical report. 23 pages, 1 figure, 16 tables</p></details> |
 | **[How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](https://arxiv.org/abs/2612.07608v1)** |  | 2026-12-04 | <details><summary>20 pa...</summary><p>20 pages, 3 figures, 11 tables. Code: https://github.com/ilyoskaist/uzbek-tts-data-requirements</p></details> |
 | **[PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis](https://arxiv.org/abs/2611.29455v2)** |  | 2026-11-28 | <details><summary>7 pag...</summary><p>7 pages, 6 figures, 1 table. Code: https://github.com/Firojpaudel/PAWP_TTS | Audio Demo: https://huggingface.co/spaces/Firoj112/pawp-tts-demo | Models: https://huggingface.co/Firoj112/pawp-tts-1.5m and https://huggingface.co/Firoj112/pawp-tts-300k</p></details> |
 | **[Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197v1)** |  | 2026-11-27 | 16 pages, 7 figures |
 | **[TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091v1)** |  | 2026-11-26 |  |
 | **[A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential](https://arxiv.org/abs/2607.12235v3)** |  | 2026-11-25 |  |
-| **[Spectral Boundary Failures in Voiceless Obstruents Across Modern Neural TTS Architectures](https://arxiv.org/abs/2611.35127v1)** |  | 2026-11-25 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, 1 table. Submitted to Interspeech 2026</p></details> |
-| **[InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS](https://arxiv.org/abs/2611.33937v1)** |  | 2026-11-25 |  |
 
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
