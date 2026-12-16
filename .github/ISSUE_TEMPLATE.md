@@ -26,6 +26,7 @@ labels: documentation
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](https://arxiv.org/abs/2612.24460v1)** |  | 2026-12-15 | <details><summary>45 pa...</summary><p>45 pages. Code, recipes and models: https://github.com/andrijaster/small_tts</p></details> |
 | **[HybridEmo: Multi-Emotion Modeling for Instruction-Following TTS](https://arxiv.org/abs/2608.30325v2)** |  | 2026-12-14 | <details><summary>AAAI ...</summary><p>AAAI 2027. Code is available at https://github.com/ictnlp/HybridEmo. Demo page: https://zhouyan19.github.io/HybridEmo-demo/</p></details> |
 | **[Irodori-TTS v5 Technical Report](https://arxiv.org/abs/2612.20156v1)** |  | 2026-12-12 | <details><summary>16 pa...</summary><p>16 pages, 1 figure. Code: https://github.com/Aratako/Irodori-TTS</p></details> |
 | **[TTS-PRISM: A Perceptual Reasoning and Interpretable Speech Model for Fine-Grained Diagnosis](https://arxiv.org/abs/2604.22225v3)** |  | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted at NCMMSC 2026. Revised version</p></details> |
@@ -40,7 +41,6 @@ labels: documentation
 | **[PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis](https://arxiv.org/abs/2611.29455v2)** |  | 2026-11-28 | <details><summary>7 pag...</summary><p>7 pages, 6 figures, 1 table. Code: https://github.com/Firojpaudel/PAWP_TTS | Audio Demo: https://huggingface.co/spaces/Firoj112/pawp-tts-demo | Models: https://huggingface.co/Firoj112/pawp-tts-1.5m and https://huggingface.co/Firoj112/pawp-tts-300k</p></details> |
 | **[Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197v1)** |  | 2026-11-27 | 16 pages, 7 figures |
 | **[TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091v1)** |  | 2026-11-26 |  |
-| **[A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential](https://arxiv.org/abs/2607.12235v3)** |  | 2026-11-25 |  |
 
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
