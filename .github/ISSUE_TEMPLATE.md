@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 16, 2026
+title: Latest Papers - December 17, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -64,6 +64,7 @@ labels: documentation
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models](https://arxiv.org/abs/2612.25816v1)** |  | 2026-12-16 |  |
 | **[Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids](https://arxiv.org/abs/2612.12202v1)** |  | 2026-12-07 | <details><summary>16 pa...</summary><p>16 pages, 7 figures, 11 tables. Project page: https://listen-speak-move.github.io</p></details> |
 | **[ParaGeo: Decomposing Paralinguistic Variation into a Shared Latent Geometry](https://arxiv.org/abs/2610.03125v2)** |  | 2026-12-07 |  |
 | **[Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR](https://arxiv.org/abs/2612.10578v1)** |  | 2026-12-07 | <details><summary>Accep...</summary><p>Accepted to ISCSLP 2026</p></details> |
@@ -78,4 +79,3 @@ labels: documentation
 | **[ClusterVAD: Threshold-Free Unsupervised Voice Activity Detection with Pre-Trained Neural Representations](https://arxiv.org/abs/2611.33059v1)** |  | 2026-11-24 |  |
 | **[Is Prosody Encoded in the Neural Audio Codec Mimi?](https://arxiv.org/abs/2611.32795v1)** |  | 2026-11-24 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, Published as a Speech Prosody 2026 conference paper, 569-573, doi: 10.21437/SpeechProsody.2026-115</p></details> |
 | **[fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija](https://arxiv.org/abs/2612.11785v1)** |  | 2026-11-21 |  |
-| **[VoxSafeBench: Not Just What Is Said, but Who, How, and Where](https://arxiv.org/abs/2604.14548v3)** |  | 2026-11-16 |  |
