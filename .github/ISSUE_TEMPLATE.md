@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 17, 2026
+title: Latest Papers - December 18, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,6 +7,7 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](https://arxiv.org/abs/2612.27068v1)** |  | 2026-12-16 |  |
 | **[EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders](https://arxiv.org/abs/2612.21367v1)** |  | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027 (Main Track). 9 pages, 2 figures</p></details> |
 | **[Latent Bridge Purification for Breaking Perturbation-Based Voice Defenses](https://arxiv.org/abs/2601.02444v2)** |  | 2026-12-13 | <details><summary>Exten...</summary><p>Extended version of the accepted conference paper, including supplementary material, ablation studies, and computational overhead analysis</p></details> |
 | **[Fine-Tuning Orpheus-3B for Tajik Speech Synthesis](https://arxiv.org/abs/2612.20173v1)** |  | 2026-12-12 | <details><summary>4 pag...</summary><p>4 pages, 2 tables. Model: https://huggingface.co/SaidzodaEng/orpheus-tajik-tts</p></details> |
@@ -21,7 +22,6 @@ labels: documentation
 | **[UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis](https://arxiv.org/abs/2612.00824v1)** |  | 2026-12-01 | <details><summary>Submi...</summary><p>Submitted to IEEE Open Journal of Signal Processing (OJSP)</p></details> |
 | **[LFM3 Technical Report](https://arxiv.org/abs/2612.00514v1)** |  | 2026-11-30 | <details><summary>Model...</summary><p>Models: https://huggingface.co/collections/LiquidAI/lfm3</p></details> |
 | **[Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input](https://arxiv.org/abs/2611.40840v1)** |  | 2026-11-30 |  |
-| **[PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis](https://arxiv.org/abs/2611.29455v2)** |  | 2026-11-28 | <details><summary>7 pag...</summary><p>7 pages, 6 figures, 1 table. Code: https://github.com/Firojpaudel/PAWP_TTS | Audio Demo: https://huggingface.co/spaces/Firoj112/pawp-tts-demo | Models: https://huggingface.co/Firoj112/pawp-tts-1.5m and https://huggingface.co/Firoj112/pawp-tts-300k</p></details> |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
