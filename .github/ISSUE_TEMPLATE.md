@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 21, 2026
+title: Latest Papers - December 22, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,6 +7,8 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[What Did I Just Say? Self-Listening for Full-Duplex Speech Models](https://arxiv.org/abs/2609.05592v2)** |  | 2026-12-19 |  |
+| **[Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French](https://arxiv.org/abs/2612.32234v1)** |  | 2026-12-19 | <details><summary>11 pa...</summary><p>11 pages, figures included. Preprint</p></details> |
 | **[Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](https://arxiv.org/abs/2612.27068v1)** |  | 2026-12-16 |  |
 | **[EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders](https://arxiv.org/abs/2612.21367v1)** |  | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027 (Main Track). 9 pages, 2 figures</p></details> |
 | **[Latent Bridge Purification for Breaking Perturbation-Based Voice Defenses](https://arxiv.org/abs/2601.02444v2)** |  | 2026-12-13 | <details><summary>Exten...</summary><p>Extended version of the accepted conference paper, including supplementary material, ablation studies, and computational overhead analysis</p></details> |
@@ -20,12 +22,11 @@ labels: documentation
 | **[Morpho-VITS: Variational Inference with Morphological Modeling for End-to-End Speech Synthesis of a Tonal Bantu Language](https://arxiv.org/abs/2609.24310v2)** |  | 2026-12-04 | <details><summary>6 pag...</summary><p>6 pages, 2 figures, 2 tables</p></details> |
 | **[How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](https://arxiv.org/abs/2612.07608v1)** |  | 2026-12-04 | <details><summary>20 pa...</summary><p>20 pages, 3 figures, 11 tables. Code: https://github.com/ilyoskaist/uzbek-tts-data-requirements</p></details> |
 | **[UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis](https://arxiv.org/abs/2612.00824v1)** |  | 2026-12-01 | <details><summary>Submi...</summary><p>Submitted to IEEE Open Journal of Signal Processing (OJSP)</p></details> |
-| **[LFM3 Technical Report](https://arxiv.org/abs/2612.00514v1)** |  | 2026-11-30 | <details><summary>Model...</summary><p>Models: https://huggingface.co/collections/LiquidAI/lfm3</p></details> |
-| **[Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input](https://arxiv.org/abs/2611.40840v1)** |  | 2026-11-30 |  |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly](https://arxiv.org/abs/2612.29495v1)** |  | 2026-12-17 | <details><summary>accep...</summary><p>accepted by ICLR 2027</p></details> |
 | **[Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](https://arxiv.org/abs/2612.24460v1)** |  | 2026-12-15 | <details><summary>45 pa...</summary><p>45 pages. Code, recipes and models: https://github.com/andrijaster/small_tts</p></details> |
 | **[HybridEmo: Multi-Emotion Modeling for Instruction-Following TTS](https://arxiv.org/abs/2608.30325v2)** |  | 2026-12-14 | <details><summary>AAAI ...</summary><p>AAAI 2027. Code is available at https://github.com/ictnlp/HybridEmo. Demo page: https://zhouyan19.github.io/HybridEmo-demo/</p></details> |
 | **[Irodori-TTS v5 Technical Report](https://arxiv.org/abs/2612.20156v1)** |  | 2026-12-12 | <details><summary>16 pa...</summary><p>16 pages, 1 figure. Code: https://github.com/Aratako/Irodori-TTS</p></details> |
@@ -40,7 +41,6 @@ labels: documentation
 | **[How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](https://arxiv.org/abs/2612.07608v1)** |  | 2026-12-04 | <details><summary>20 pa...</summary><p>20 pages, 3 figures, 11 tables. Code: https://github.com/ilyoskaist/uzbek-tts-data-requirements</p></details> |
 | **[PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis](https://arxiv.org/abs/2611.29455v2)** |  | 2026-11-28 | <details><summary>7 pag...</summary><p>7 pages, 6 figures, 1 table. Code: https://github.com/Firojpaudel/PAWP_TTS | Audio Demo: https://huggingface.co/spaces/Firoj112/pawp-tts-demo | Models: https://huggingface.co/Firoj112/pawp-tts-1.5m and https://huggingface.co/Firoj112/pawp-tts-300k</p></details> |
 | **[Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197v1)** |  | 2026-11-27 | 16 pages, 7 figures |
-| **[TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091v1)** |  | 2026-11-26 |  |
 
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
