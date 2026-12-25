@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 24, 2026
+title: Latest Papers - December 25, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,6 +7,8 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot](https://arxiv.org/abs/2612.38800v1)** |  | 2026-12-23 | <details><summary>6 pag...</summary><p>6 pages, 6 tables. Accepted at the Second Workshop on Knowledge-Augmented Multimodal Information Processing (KAMIP 2026), in conjunction with IEEE BigData 2026</p></details> |
+| **[MSpoofTTS: Multi-Resolution Spoof-Guided Inference for Discrete Speech Synthesis](https://arxiv.org/abs/2603.05373v4)** |  | 2026-12-23 | <details><summary>7 pag...</summary><p>7 pages, 3 figures, 3 tables, 2 algorithms. Accepted to Interspeech 2026</p></details> |
 | **[HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation](https://arxiv.org/abs/2612.36904v1)** |  | 2026-12-22 |  |
 | **[FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis](https://arxiv.org/abs/2612.36760v1)** |  | 2026-12-22 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, 3 tables</p></details> |
 | **[Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](https://arxiv.org/abs/2612.36670v1)** |  | 2026-12-22 | 11 pages |
@@ -20,14 +22,13 @@ labels: documentation
 | **[Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](https://arxiv.org/abs/2612.27068v1)** |  | 2026-12-16 |  |
 | **[EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders](https://arxiv.org/abs/2612.21367v1)** |  | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027 (Main Track). 9 pages, 2 figures</p></details> |
 | **[Latent Bridge Purification for Breaking Perturbation-Based Voice Defenses](https://arxiv.org/abs/2601.02444v2)** |  | 2026-12-13 | <details><summary>Exten...</summary><p>Extended version of the accepted conference paper, including supplementary material, ablation studies, and computational overhead analysis</p></details> |
-| **[Fine-Tuning Orpheus-3B for Tajik Speech Synthesis](https://arxiv.org/abs/2612.20173v1)** |  | 2026-12-12 | <details><summary>4 pag...</summary><p>4 pages, 2 tables. Model: https://huggingface.co/SaidzodaEng/orpheus-tajik-tts</p></details> |
-| **[Heard Enough to Act: Early Tool Calling in Spoken Dialogue Systems](https://arxiv.org/abs/2610.34653v2)** |  | 2026-12-10 | <details><summary>Submi...</summary><p>Submitted to ICASSP 2027</p></details> |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[CN-NewsTTS Bench: A Target-Level Automatic Benchmark for Raw-Input Chinese News TTS Pronunciation](https://arxiv.org/abs/2606.24714v2)** |  | 2026-12-23 | <details><summary>Autho...</summary><p>Author's accepted manuscript for ISCSLP 2026. 4 pages, 7 tables, no figures. This revision adds a 120-item human audit, written-target cluster bootstrap intervals, and a non-target context error analysis</p></details> |
+| **[Edit Who Speaks, Control How They Speak: Global Timbre Editing and Local Instruction Control for TTS](https://arxiv.org/abs/2610.11437v3)** |  | 2026-12-23 |  |
 | **[FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis](https://arxiv.org/abs/2612.36760v1)** |  | 2026-12-22 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, 3 tables</p></details> |
-| **[Edit Who Speaks, Control How They Speak: Global Timbre Editing and Local Instruction Control for TTS](https://arxiv.org/abs/2610.11437v2)** |  | 2026-12-21 |  |
 | **[PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning](https://arxiv.org/abs/2612.33294v1)** |  | 2026-12-20 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027</p></details> |
 | **[TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly](https://arxiv.org/abs/2612.29495v1)** |  | 2026-12-17 | <details><summary>accep...</summary><p>accepted by ICLR 2027</p></details> |
 | **[Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](https://arxiv.org/abs/2612.24460v1)** |  | 2026-12-15 | <details><summary>45 pa...</summary><p>45 pages. Code, recipes and models: https://github.com/andrijaster/small_tts</p></details> |
@@ -40,7 +41,6 @@ labels: documentation
 | **[TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single resource](https://arxiv.org/abs/2612.12795v1)** |  | 2026-12-08 |  |
 | **[Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](https://arxiv.org/abs/2612.12745v1)** |  | 2026-12-08 |  |
 | **[Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](https://arxiv.org/abs/2612.12071v1)** |  | 2026-12-07 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 8 tables</p></details> |
-| **[VoXtream3: Efficient Streaming Multilingual TTS](https://arxiv.org/abs/2612.07804v1)** |  | 2026-12-04 | <details><summary>Techn...</summary><p>Technical report. 23 pages, 1 figure, 16 tables</p></details> |
 
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
