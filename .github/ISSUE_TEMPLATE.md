@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 29, 2026
+title: Latest Papers - December 30, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,6 +7,11 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721v2)** |  | 2026-12-29 |  |
+| **[Generative Expressive Conversational Speech Synthesis](https://arxiv.org/abs/2407.21491v3)** |  | 2026-12-29 | <details><summary>14 pa...</summary><p>14 pages, 6 figures, 8 tables. Accepted by ACM MM 2024</p></details> |
+| **[Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction](https://arxiv.org/abs/2612.45903v1)** |  | 2026-12-29 |  |
+| **[Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697v5)** |  | 2026-12-29 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
+| **[PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis](https://arxiv.org/abs/2612.43749v1)** |  | 2026-12-27 |  |
 | **[SpeechScript: Text-to-Speech as Program Generation](https://arxiv.org/abs/2612.42632v1)** |  | 2026-12-26 | <details><summary>Our p...</summary><p>Our project page is available at https://zhishengzheng.com/speechscript</p></details> |
 | **[LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS](https://arxiv.org/abs/2612.42061v1)** |  | 2026-12-25 | <details><summary>17 pa...</summary><p>17 pages, 5 figures. Audio samples, interactive comparisons, and benchmark index are available at https://glue-yqlu.github.io/LongSpeakDemo/</p></details> |
 | **[Longtail-TTS: Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197v2)** |  | 2026-12-25 | 15 pages, 6 figures |
@@ -17,15 +22,11 @@ labels: documentation
 | **[FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis](https://arxiv.org/abs/2612.36760v1)** |  | 2026-12-22 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, 3 tables</p></details> |
 | **[Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](https://arxiv.org/abs/2612.36670v1)** |  | 2026-12-22 | 11 pages |
 | **[AuDirector: A Self-Reflective Closed-Loop Framework for Immersive Audio Storytelling](https://arxiv.org/abs/2605.11866v3)** |  | 2026-12-22 | <details><summary>Publi...</summary><p>Published in INTERSPEECH 2026</p></details> |
-| **[Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony](https://arxiv.org/abs/2612.34401v1)** |  | 2026-12-21 | <details><summary>14 pa...</summary><p>14 pages, 2 figures, 8 tables</p></details> |
-| **[Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697v4)** |  | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
-| **[RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing](https://arxiv.org/abs/2612.33701v1)** |  | 2026-12-20 | <details><summary>Accep...</summary><p>Accepted/presented at IEEE SLT 2026</p></details> |
-| **[PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning](https://arxiv.org/abs/2612.33294v1)** |  | 2026-12-20 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027</p></details> |
-| **[What Did I Just Say? Self-Listening for Full-Duplex Speech Models](https://arxiv.org/abs/2609.05592v2)** |  | 2026-12-19 |  |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis](https://arxiv.org/abs/2612.43749v1)** |  | 2026-12-27 |  |
 | **[Longtail-TTS: Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197v2)** |  | 2026-12-25 | 15 pages, 6 figures |
 | **[CN-NewsTTS Bench: A Target-Level Automatic Benchmark for Raw-Input Chinese News TTS Pronunciation](https://arxiv.org/abs/2606.24714v2)** |  | 2026-12-23 | <details><summary>Autho...</summary><p>Author's accepted manuscript for ISCSLP 2026. 4 pages, 7 tables, no figures. This revision adds a 120-item human audit, written-target cluster bootstrap intervals, and a non-target context error analysis</p></details> |
 | **[Edit Who Speaks, Control How They Speak: Global Timbre Editing and Local Instruction Control for TTS](https://arxiv.org/abs/2610.11437v3)** |  | 2026-12-23 |  |
@@ -40,11 +41,11 @@ labels: documentation
 | **[LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](https://arxiv.org/abs/2612.16022v1)** |  | 2026-12-10 | <details><summary>Code ...</summary><p>Code and model weights are available at https://github.com/meituan-longcat/LongCat-AudioDiT2</p></details> |
 | **[Content-Stratified Evaluation of Adapted Neural-Codec TTS for Health Communication in Low Resource Languages](https://arxiv.org/abs/2612.14602v1)** |  | 2026-12-09 | <details><summary>18 pa...</summary><p>18 pages, 5 figures, 19 tables</p></details> |
 | **[TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single resource](https://arxiv.org/abs/2612.12795v1)** |  | 2026-12-08 |  |
-| **[Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](https://arxiv.org/abs/2612.12745v1)** |  | 2026-12-08 |  |
 
 ## Audio Caption
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[COMET: Concept Space Dissection of the Modality Gap in Audio-Text Multimodal Contrastive Embeddings](https://arxiv.org/abs/2605.29628v2)** |  | 2026-12-28 | <details><summary>Under...</summary><p>Under Review at TASLP</p></details> |
 | **[TAC2: Timestamped Audio Captioning as composable functions](https://arxiv.org/abs/2610.36568v2)** |  | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted to ICLR 2027</p></details> |
 | **[AudioMap: Cloze-and-Choice Reinforcement Learning for Time-Aware Dense Audio Captioning](https://arxiv.org/abs/2608.09559v2)** |  | 2026-12-10 |  |
 | **[MixCards: Evaluating Structured Descriptions of Multi-Source Sound Scenes](https://arxiv.org/abs/2610.38276v2)** |  | 2026-12-02 | <details><summary>Bench...</summary><p>Benchmark dataset: https://doi.org/10.5281/zenodo.23702059 Code: https://github.com/Sound-Captioning-for-Accessibility/mixcardbench</p></details> |
@@ -59,7 +60,6 @@ labels: documentation
 | **[TAC: Timestamped Audio Captioning](https://arxiv.org/abs/2602.15766v2)** |  | 2026-10-06 |  |
 | **[CARD: Cross-component Audio Representation Distillation for Encoder-Free Audio Captioning](https://arxiv.org/abs/2607.04619v2)** |  | 2026-09-30 | <details><summary>Accep...</summary><p>Accepted to IEEE Spoken Language Technology (SLT) 2026</p></details> |
 | **[TEMA: Evidence-Grounded Temporal Question Answering in Multi-Turn Multi-Audio Dialogs](https://arxiv.org/abs/2609.30029v1)** |  | 2026-09-24 | 5 pages, 2 figures |
-| **[An Evaluation Framework for Structured Audio Captions Validated by Controlled Perturbations](https://arxiv.org/abs/2607.21424v2)** |  | 2026-09-24 |  |
 
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
