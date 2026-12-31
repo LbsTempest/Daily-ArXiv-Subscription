@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 30, 2026
+title: Latest Papers - December 31, 2026
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,7 +7,9 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
-| **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721v2)** |  | 2026-12-29 |  |
+| **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721v3)** |  | 2026-12-30 |  |
+| **[Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis](https://arxiv.org/abs/2607.24430v2)** |  | 2026-12-29 | <details><summary>10 pa...</summary><p>10 pages, 5 figures, 5 tables. Accepted by ACM MM 2026</p></details> |
+| **[Chain-Talker: Chain Understanding and Rendering for Empathetic Conversational Speech Synthesis](https://arxiv.org/abs/2505.12597v2)** |  | 2026-12-29 | <details><summary>16 pa...</summary><p>16 pages, 5 figures, 5 tables. Accepted by ACL 2025 (Findings)</p></details> |
 | **[Generative Expressive Conversational Speech Synthesis](https://arxiv.org/abs/2407.21491v3)** |  | 2026-12-29 | <details><summary>14 pa...</summary><p>14 pages, 6 figures, 8 tables. Accepted by ACM MM 2024</p></details> |
 | **[Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction](https://arxiv.org/abs/2612.45903v1)** |  | 2026-12-29 |  |
 | **[Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697v5)** |  | 2026-12-29 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
@@ -20,8 +22,6 @@ labels: documentation
 | **[MSpoofTTS: Multi-Resolution Spoof-Guided Inference for Discrete Speech Synthesis](https://arxiv.org/abs/2603.05373v4)** |  | 2026-12-23 | <details><summary>7 pag...</summary><p>7 pages, 3 figures, 3 tables, 2 algorithms. Accepted to Interspeech 2026</p></details> |
 | **[HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation](https://arxiv.org/abs/2612.36904v1)** |  | 2026-12-22 |  |
 | **[FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis](https://arxiv.org/abs/2612.36760v1)** |  | 2026-12-22 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, 3 tables</p></details> |
-| **[Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](https://arxiv.org/abs/2612.36670v1)** |  | 2026-12-22 | 11 pages |
-| **[AuDirector: A Self-Reflective Closed-Loop Framework for Immersive Audio Storytelling](https://arxiv.org/abs/2605.11866v3)** |  | 2026-12-22 | <details><summary>Publi...</summary><p>Published in INTERSPEECH 2026</p></details> |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
@@ -64,6 +64,7 @@ labels: documentation
 ## Speech language model
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
+| **[Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech](https://arxiv.org/abs/2612.47343v1)** |  | 2026-12-29 | 23 pages, 8 figures |
 | **[CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue](https://arxiv.org/abs/2612.36528v1)** |  | 2026-12-22 |  |
 | **[SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs](https://arxiv.org/abs/2612.35317v1)** |  | 2026-12-21 |  |
 | **[Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling](https://arxiv.org/abs/2612.28948v1)** |  | 2026-12-17 |  |
@@ -78,4 +79,3 @@ labels: documentation
 | **[What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation](https://arxiv.org/abs/2612.01296v1)** |  | 2026-12-01 |  |
 | **[WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](https://arxiv.org/abs/2611.36921v1)** |  | 2026-11-27 | <details><summary>Accep...</summary><p>Accepted at IEEE SLT 2026</p></details> |
 | **[TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091v1)** |  | 2026-11-26 |  |
-| **[When Does Predictor-Based RL Align with Human Perception? A Study of Subjective Rewards in Codec-Based Speech Language Models](https://arxiv.org/abs/2608.31035v2)** |  | 2026-11-26 | EACL 2027 Main |
