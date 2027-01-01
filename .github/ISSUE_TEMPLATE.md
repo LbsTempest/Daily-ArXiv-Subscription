@@ -1,5 +1,5 @@
 ---
-title: Latest Papers - December 31, 2026
+title: Latest Papers - January 01, 2027
 labels: documentation
 ---
 **Please check the [Github page](https://github.com/LbsTempest/Daily-ArXiv-Subscription) for a better reading experience and more papers.**
@@ -7,7 +7,8 @@ labels: documentation
 ## Speech Synthesis
 | **Title** | **Link** | **Date** | **Comment** |
 | --- | --- | --- | --- |
-| **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721v3)** |  | 2026-12-30 |  |
+| **[X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning](https://arxiv.org/abs/2605.05611v3)** |  | 2026-12-31 | <details><summary>17 pa...</summary><p>17 pages, 4 figures, and 14 tables</p></details> |
+| **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721v4)** |  | 2026-12-31 |  |
 | **[Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis](https://arxiv.org/abs/2607.24430v2)** |  | 2026-12-29 | <details><summary>10 pa...</summary><p>10 pages, 5 figures, 5 tables. Accepted by ACM MM 2026</p></details> |
 | **[Chain-Talker: Chain Understanding and Rendering for Empathetic Conversational Speech Synthesis](https://arxiv.org/abs/2505.12597v2)** |  | 2026-12-29 | <details><summary>16 pa...</summary><p>16 pages, 5 figures, 5 tables. Accepted by ACL 2025 (Findings)</p></details> |
 | **[Generative Expressive Conversational Speech Synthesis](https://arxiv.org/abs/2407.21491v3)** |  | 2026-12-29 | <details><summary>14 pa...</summary><p>14 pages, 6 figures, 8 tables. Accepted by ACM MM 2024</p></details> |
@@ -21,7 +22,6 @@ labels: documentation
 | **[Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot](https://arxiv.org/abs/2612.38800v1)** |  | 2026-12-23 | <details><summary>6 pag...</summary><p>6 pages, 6 tables. Accepted at the Second Workshop on Knowledge-Augmented Multimodal Information Processing (KAMIP 2026), in conjunction with IEEE BigData 2026</p></details> |
 | **[MSpoofTTS: Multi-Resolution Spoof-Guided Inference for Discrete Speech Synthesis](https://arxiv.org/abs/2603.05373v4)** |  | 2026-12-23 | <details><summary>7 pag...</summary><p>7 pages, 3 figures, 3 tables, 2 algorithms. Accepted to Interspeech 2026</p></details> |
 | **[HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation](https://arxiv.org/abs/2612.36904v1)** |  | 2026-12-22 |  |
-| **[FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis](https://arxiv.org/abs/2612.36760v1)** |  | 2026-12-22 | <details><summary>5 pag...</summary><p>5 pages, 1 figure, 3 tables</p></details> |
 
 ## TTS
 | **Title** | **Link** | **Date** | **Comment** |
